@@ -1,0 +1,10 @@
+===============================
+Bienvenu dans le mode d'emploie 
+===============================
+
+Ici sont les informations importantes à savoir lors de la création 
+et la gestion d'un ou plusieurs distributeur(s) et de ses produits. 
+
+==========================
+Création d'un distributeur
+==========================
