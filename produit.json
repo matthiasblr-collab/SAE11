@@ -1,0 +1,72 @@
+{
+    "boissons": [
+        {
+            "nom": "Fanta", // association clé valeur
+            "prix": 1.50
+        },
+        {
+            "nom": "Coca cola",
+            "prix": 1.50
+        },
+        {
+            "nom": "Ice-tea",
+            "prix": 1.50
+        },
+        {
+            "nom": "Eau",
+            "prix": 1.00
+        }
+    ],
+    "plats": [
+        {
+            "nom": "pastabox",
+            "prix": 0.00
+        },
+        {
+            "nom": "sandwich",
+            "prix": 0.00
+        }
+    ],
+    "gateaux": [
+        {
+            "nom": "kinder bueno white",
+            "prix": 1.90 
+        },
+        {
+            "nom": "kinder bueno classic",
+            "prix": 1.90
+        },
+        {
+            "nom": "balisto",
+            "prix": 1.20
+        },
+        {
+            "nom": "oreo",
+            "prix": 1.00
+        },
+        {
+            "nom": "brookie",
+            "prix": 1.80
+        }
+    ],
+    "aperitifs": [
+        {
+            "nom": "chips nature",
+            "prix": 0.80
+        },
+        {
+            "nom": "chips poulet roti",
+            "prix": 0.80
+        }
+    ],
+    "bonbons": [
+        {
+            "nom": "m&m's",
+            "prix": 1.50
+        },
+        {
+            "nom": "haribo",
+            "prix": "2.00"
+        }
+    ]
+}
