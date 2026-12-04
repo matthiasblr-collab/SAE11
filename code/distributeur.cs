@@ -12,7 +12,7 @@ public class CreationDistributeur
 
 
   }
-  public void LancerGestion()
+  public void LancerGestion()// lance la gestion des distributeur 
   {
     List<Distributeur> monDistri = new List<Distributeur>();// on crée une liste de distributeurs pour stocker les distributeurs créés par l'utilisateur
 
@@ -23,7 +23,7 @@ public class CreationDistributeur
 
     Console.WriteLine("Voulez-vous accéder au mode d'emploie ?");
     Console.WriteLine("Saisir 'oui' ou 'non'.");
-    if( user == "oui")
+    if( user == "oui") // si user saisi oui utilisé le MD emploie 
     {
       if(File.Exists("modedemploie.txt"))
       {
@@ -31,7 +31,7 @@ public class CreationDistributeur
         StreamReader mdemploie = new StreamReader(fs);
       }
     }
-    else if(user == "non")
+    else if(user == "non") // si il saisi non ne rine afficher 
     {
       return;
     }
