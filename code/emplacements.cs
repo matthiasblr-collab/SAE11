@@ -4,6 +4,10 @@ using System.IO;
 
 public class CreationEmplacement //creation class emplacement 
 {
+
+    //=====================
+    //STRUCTURE EMPLACEMENT
+    //=====================
         public struct Emplacment // on def strcutur emplacement 
     {
         public string referenceprod; //ex:"PL001A
@@ -14,48 +18,75 @@ public class CreationEmplacement //creation class emplacement
         
     }
 
-    //==========================================
-    //LANCEMENT DE LA CREATION DES EMPLACEMENTS
-    //==========================================
-    public void DefinirEmplacement()
-    {
-        
-    }
+//==================
+//STRUCTURE PRODUIT
+//=================
+    public struct Produit
+{
+    public float prix;// en euros
+    public string reference;// PM6000
+    public string nom; //sandwich 
+}
+
+   
 
 //=========================
 //CREATION DES EMPLACEMENTS
 //=========================
-    static Emplacement creer_Emplacement()
+    static Dictionary<Emplacment,Produit> creer_Emplacement()
     {
-        Emplacement emplacement = new Emplacement 
+        Emplacement emplacement = new Emplacement //clé
         {
             referenceprod="",
             code="",
             stock=""
         };
-        List<Emplacement> monEmplacement = new List<Emplacement>(); // créer lst Emplacment pour 
+
+        Produit produit = new Produit //valeur
+        {
+            prix="",
+            reference="",
+            nom="",
+        };
+            // la clé du dictionnaire c'est l'emplacement et la valeur c'est le produit 
+        
+        
+
+        Dictionary<Emplacement,Produit> monEmplacement = new Dictionary<Emplacement,Produit>(); // créer lst Emplacment pour 
 
         accueilEmplacement();
      while (true)
         {
            Console.Write("Veuillez saisir le code de l'emplacment exmeple: 'A1'"); // Demande le code 
         emplacement.code = Console.ReadLine();
-
-        Console.Write("Veuillez saisir la reference du produit exemple: 'PL001A'"); //Demande la ref 
+        
+        Console.WriteLine("Veuillez saisir la reference du produit exemple: 'PL001A'"); //Demande la ref 
         emplacement.referenceprod = Console.ReadLine();
 
-        Console.Write("Veuillez saisir le stock de l'emplacement exemple: '10'"); // Dmd le stock 
+        Console.WriteLine("Veuillez saisir le stock de l'emplacement exemple: '10'"); // Dmd le stock 
         emplacement.stock = int.Parse(Console.ReadLine()); 
+
+        Console.WriteLine("saisir le nom du produit");
+        produit.nom = Console.ReadLine();
+
+        Console.WriteLine("Saisir la reference");
+        produit.reference = Console.ReadLine();
+
+        Console.WriteLine("Saisir le prix");
+        produit.prix = float.Parse(Console.ReadLine());
+
+        monEmplacement.Add(emplacement, produit);
+
+        break;
         }
-       return emplacement;
+        Console.WriteLine(monEmplacement);
+        
+
+
+
+       
     }
-    //========================
-    //GESTION DES EMPLACEMENTS
-    //========================
-    static void gestion_Emplacement(List<Emplacement> monEmplacement)
-    {
-    
-    }
+   
 
 
 //=============
