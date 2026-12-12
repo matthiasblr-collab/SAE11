@@ -8,20 +8,12 @@ class Program
       //DECLARATION
       //============
       CreationDistributeur gestion = new CreationDistributeur();// définir la class 
-
+      CreationEmplacement emplacement = new CreationEmplacement(); //definir la class
     //=======
     // DEBUT
     //=======
 
      gestion.LancerGestion();
-
-    
-
-      
-
-
-
-    }   
-
-   
+     emplacement.creer_Emplacement();
+    }  
 }    

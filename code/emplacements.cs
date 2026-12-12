@@ -35,26 +35,24 @@ public class CreationEmplacement //creation class emplacement
 //=========================
     static Dictionary<Emplacment,Produit> creer_Emplacement()
     {
-        Emplacement emplacement = new Emplacement //clé
+         Emplacement emplacement = new Emplacement //clé
         {
             referenceprod="",
             code="",
-            stock=""
+            stock=0,
         };
 
         Produit produit = new Produit //valeur
         {
-            prix="",
+            prix=0f,
             reference="",
             nom="",
         };
             // la clé du dictionnaire c'est l'emplacement et la valeur c'est le produit 
         
-        
+        Dictionary<Emplacement,Produit> mesEmplacements = new Dictionary<Emplacement,Produit>(); // créer lst Emplacment pour 
 
-        Dictionary<Emplacement,Produit> monEmplacement = new Dictionary<Emplacement,Produit>(); // créer lst Emplacment pour 
-
-        accueilEmplacement();
+        acceuilEmplacement();
      while (true)
         {
            Console.Write("Veuillez saisir le code de l'emplacment exmeple: 'A1'"); // Demande le code 
@@ -75,24 +73,27 @@ public class CreationEmplacement //creation class emplacement
         Console.WriteLine("Saisir le prix");
         produit.prix = float.Parse(Console.ReadLine());
 
-        monEmplacement.Add(emplacement, produit);
+        mesEmplacements.Add(emplacement, produit);
 
         break;
         }
-        Console.WriteLine(monEmplacement);
-        
 
-
-
-       
+        foreach (var paire in mesEmplacements)
+        {
+            Console.WriteLine(
+                "Code emplacement : " + paire.Key.code +
+                " | Référence emplacement : " + paire.Key.referenceprod +
+                " | Stock : " + paire.Key.stock +
+                " | Nom : " + paire.Value.nom +
+                " | Référence produit : " + paire.Value.reference +
+                " | Prix : " + paire.Value.prix + " €");
+        }
     }
    
-
-
 //=============
 //FONCTION TEXT
 //=============
-  public void acceuilEmplacement()
+  static void acceuilEmplacement()
     {
         Console.WriteLine("================================");
         Console.WriteLine("=   GESTION DES EMPLACEMENTS   =");

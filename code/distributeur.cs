@@ -106,6 +106,13 @@ public class CreationDistributeur
         }
       break;
     }
+
+    foreach(Distributeur distrb in monDistri)
+    {
+      Console.WriteLine("L'Identifient du distributeur est : " + distrb.Key.id + 
+                        "La localisation du distributeur est : " + distrb.Key.loc + 
+                        "L'organisation : " + distrb.Key.nomOrganisation);
+    }
   
   }
 
