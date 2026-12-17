@@ -5,55 +5,36 @@ public class CreationDistributeur
 {
   public struct Distributeur // on définit une structure Distributeur qui contient les informations d'un distributeur
   {
-    public string id;
+    public string id; //A0000A 
     public string nomOrganisation;
     public string loc;
-
-
-
   }
   public void LancerGestion()// lance la gestion des distributeur 
   {
+    //Declaration 
     List<Distributeur> monDistri = new List<Distributeur>();// on crée une liste de distributeurs pour stocker les distributeurs créés par l'utilisateur
-
+    string reponse;
     acceuil();
     Console.Write("Veuillez saisir votre nom d'utilisateur:");
     string user = Console.ReadLine();
     Console.WriteLine("Enchanté " + user);
 
-    Console.WriteLine("Voulez-vous accéder au mode d'emploie ?");
-    Console.WriteLine("Saisir 'oui' ou 'non'.");
-    if( user == "oui") // si user saisi oui utilisé le MD emploie 
+    Console.WriteLine("voulez vous créer un distributeur ?");
+    if(reponse == "oui")
     {
-      if(File.Exists("modedemploie.txt"))
-      {
-        FileStream fs = new FileStream("modedemploie.txt",FileMode.Open, FileAccess.Read);
-        StreamReader mdemploie = new StreamReader(fs);
-      }
+     gestion_Distributeur(monDistri, user); 
     }
-    else if(user == "non") // si il saisi non ne rine afficher 
+    else if(reponse != "oui")
     {
-      return;
+      erreur();
     }
-
-   gestion_Distributeur(monDistri, user);
-
     Fin();
-    
-   
   }
-
- 
-
-
-
-
-
 //=========================
 //CREATION DES DISTRIBUTEUR
 //=========================
 
-  static Distributeur creer_Distributeur()
+  public Distributeur creer_Distributeur()
   {
     Distributeur distributeur = new Distributeur
     {
@@ -83,8 +64,7 @@ public class CreationDistributeur
 //========================
 //GESTION DES DISTRIBUTEUR
 //========================
-
-  static void gestion_Distributeur(List<Distributeur>  monDistri, string user) //liste de distributeur 
+  public void gestion_Distributeur(List<Distributeur>  monDistri, string user) //liste de distributeur 
   {
     
       Distributeur nvDistri=creer_Distributeur();// on appelle la fonction creer_Distributeur() pour créer un nouveau distributeur
@@ -104,49 +84,48 @@ public class CreationDistributeur
         {
           break;
         }
-      break;
     }
-
     foreach(Distributeur distrb in monDistri)
     {
       Console.WriteLine("L'Identifient du distributeur est : " + distrb.Key.id + 
                         "La localisation du distributeur est : " + distrb.Key.loc + 
                         "L'organisation : " + distrb.Key.nomOrganisation);
     }
-  
   }
 
   //=================
   //FONCTION DE TEXTE
   //=================
-
-  static void creation()
+  public void creation()
   {
     Console.WriteLine("================================================");
     Console.WriteLine("   Super votre distributeur vient d'être créé   ");
     Console.WriteLine("================================================");
   }
-
-  static void Erreur()
+  public void Erreur()
   {
    Console.WriteLine("======================================================");
    Console.WriteLine("   Il y'a une ERREUR votre ID doit avec 5 caractères  ");
    Console.WriteLine("======================================================");
   }
-
-
-  static void Fin()
+  public void Fin()
   {
     Console.WriteLine("==========");
     Console.WriteLine("AU REVOIR ");
     Console.WriteLine("==========");
   } 
-
-   static void acceuil()
+  public void acceuil()
   {
     Console.WriteLine("=================================");
     Console.WriteLine("   SALUT BIENVENU DANS LE MENU   ");
     Console.WriteLine("=================================");
+  }
+
+  public void erreur()
+  {
+    Console.WriteLine("==========");
+    Console.WriteLine("  ERREUR  ");
+    Console.WriteLine("==========");
   }
 }
 

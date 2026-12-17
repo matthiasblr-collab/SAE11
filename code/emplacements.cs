@@ -8,7 +8,7 @@ public class CreationEmplacement //creation class emplacement
     //=====================
     //STRUCTURE EMPLACEMENT
     //=====================
-        public struct Emplacment // on def strcutur emplacement 
+        public struct Emplacement // on def strcutur emplacement 
     {
         public string referenceprod; //ex:"PL001A
         public string code; //ex "A1"
@@ -33,8 +33,9 @@ public class CreationEmplacement //creation class emplacement
 //=========================
 //CREATION DES EMPLACEMENTS
 //=========================
-    static Dictionary<Emplacment,Produit> creer_Emplacement()
+    public Dictionary<Emplacement,Produit> creer_Emplacement()
     {
+        string reponse; 
          Emplacement emplacement = new Emplacement //clé
         {
             referenceprod="",
@@ -75,19 +76,26 @@ public class CreationEmplacement //creation class emplacement
 
         mesEmplacements.Add(emplacement, produit);
 
-        break;
+            Console.WriteLine("Votre premier emplacement est fait voulez-vous en faire un autre ? (taper oui ou non) ");
+            reponse=Console.ReadLine();
+            if(reponse == "non")
+            {
+                break;
+            }
         }
-
         foreach (var paire in mesEmplacements)
-        {
-            Console.WriteLine(
-                "Code emplacement : " + paire.Key.code +
-                " | Référence emplacement : " + paire.Key.referenceprod +
-                " | Stock : " + paire.Key.stock +
-                " | Nom : " + paire.Value.nom +
-                " | Référence produit : " + paire.Value.reference +
-                " | Prix : " + paire.Value.prix + " €");
-        }
+            {
+                Console.WriteLine(
+                    "Code emplacement : " + paire.Key.code +
+                    " | Référence emplacement : " + paire.Key.referenceprod +
+                    " | Stock : " + paire.Key.stock +
+                    " | Nom : " + paire.Value.nom +
+                    " | Référence produit : " + paire.Value.reference +
+                    " | Prix : " + paire.Value.prix + " €");
+            }        
+
+       
+        return mesEmplacements;
     }
    
 //=============
