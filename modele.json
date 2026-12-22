@@ -1,0 +1,156 @@
+{
+
+            "id": "",
+            "nomOrganisation": "",
+            "localisation": "",
+            "actif": false,
+            "modePaiement": 5,
+            "configuration" : {
+                "nombreLignes": 0,
+                "nombreColonnes": 0,
+                "temperatureBoissons": 0,
+                "temperaturePlats": 0
+                },
+    
+    "produits":[   
+    {
+            "reference" : "BO001",
+            "categorie" :  "boissons",
+            "description" : "Boisson gazeuse a l'orange",
+            "nom": "Fanta", 
+            "prix": 1.50
+            "allergenes": []
+        },
+        {
+            "reference" : "BO002",
+            "categorie" :  "boissons",
+            "description" : "Boisson gazeuse au cola",
+            "nom": "Coca cola",
+            "prix": 1.50,
+            "allergenes": []
+        },
+        {
+            "reference" : "BO003",
+            "categorie" :  "boissons",
+            "description" : "The rafraichissant",
+            "nom": "Ice-tea",
+            "prix": 1.50,
+            "allergenes": []
+        },
+        {
+            "reference" : "BO004",
+            "categorie" :  "boissons",
+            "description" : "Eau plate rafraichissante",
+            "nom": "Eau",
+            "prix": 1.00,
+            "allergenes": []
+        },
+
+        {
+            "reference" : "PLA001",
+            "categorie" : "plats",
+            "description" : "Pate prete, a rechauffer",
+            "nom": "pastabox carbonara",
+            "prix": 0.00,
+            "allergenes": []
+        },
+        {
+           "reference" : "PLA002",
+            "categorie" : "plats",
+            "description" : "Sandwich,pain de mie,poulet,crudites",
+            "nom": "sandwich poulet",
+            "prix": 0.00,
+            "allergenes": []
+        },
+
+        {
+          "reference" : "GA001",
+            "categorie" : "gateaux" ,
+            "description" : "gaufrettes aux noisettes enrobee de chocolat blanc",
+            "nom": "kinder bueno white",
+            "prix": 1.90,
+            "allergenes": []
+        },
+        {
+            "reference" : "GA002",
+            "categorie" : "gateaux",
+            "description" : "gaufrettes aux noisettes enrobee de chocolat" ,
+            "nom": "kinder bueno classic",
+            "prix": 1.90,
+            "allergenes": []
+        },
+        {
+          "reference" : "GA003",
+            "categorie" : "gateaux",
+            "description" : "Biscuit aux cereales enrobees de chocolat",
+            "nom": "balisto",
+            "prix": 1.20,
+            "allergenes": []
+        },
+        {
+          "reference" : "GA004",
+            "categorie" : "gateaux",
+            "description" : "Biscuits cacaotes fourrage a la creme",
+            "nom": "oreo",
+            "prix": 1.00,
+            "allergenes": []
+        },
+        {
+            "reference" : "GA005",
+            "categorie" : "gateaux",
+            "description" : "melande de brownie et cookie",
+            "nom": "brookie",
+            "prix": 1.80,
+            "allergenes": []
+        },
+        {
+            "reference" : "AP001",
+            "categorie" : "aperitifs",
+            "description" : "pomme de terre croustillante,salé",
+            "nom": "chips nature",
+            "prix": 0.80,
+            "allergenes": []
+        },
+        {
+            "reference" : "AP002",
+            "categorie" : "aperitifs",
+            "description" : "pomme de terre croustillante,saveur poulet roti",
+            "nom": "chips poulet roti",
+            "prix": 0.80,
+            "allergenes": []
+        },
+
+        {
+            "reference" : "BN001",
+            "categorie" : "bonbons",
+            "description" : "cacahuetes enrobe de chocolat",
+            "nom": "m&m's",
+            "prix": 1.50,
+            "allergenes": []
+        },
+        {
+            "reference" : "BN002",
+            "categorie" : "bonbons",
+            "description" : "bonbon gelifies",
+            "nom": "haribo",
+            "prix": 2.00,
+            "allergenes": []
+        }
+              ],
+        "emplacements" : [
+        {
+            "code": ,
+            "referenceProduit": ,
+            "stock":0,
+            "capacite" :,
+
+        }
+        ],
+        "stockPieces": [
+            {
+            "valeur":,
+            "quantiteDispo":
+            }
+        ]
+       
+}
