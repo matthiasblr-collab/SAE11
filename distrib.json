@@ -1,0 +1,130 @@
+{
+    "id": "", //fichier test
+    "nomOrganisation": "",
+    "localisation": "",
+    "actif": false,
+    "modePaiement": 0,
+    "configuration": {
+        "nombreLignes": 0,
+        "nombreColonnes": 0,
+        "temperatureBoissons": 0,
+        "temperaturePlats": 0
+    },
+    "produits": [
+        {
+            "reference": "BO001",
+            "nom": "Fanta",
+            "description": "Boisson gazeuse à l’orange",
+            "categorie": "boissons",
+            "prix": 1.5,
+            "allergenes": []
+        },
+        {
+            "reference": "BO002",
+            "nom": "Coca cola",
+            "description": "Boisson gazeuse au cola",
+            "categorie": "boissons",
+            "prix": 1.5,
+            "allergenes": []
+        },
+        {
+            "reference": "BO003",
+            "nom": "Ice-tea",
+            "description": "Thé glacé rafraîchissant",
+            "categorie": "boissons",
+            "prix": 1.5,
+            "allergenes": []
+        },
+        {
+            "reference": "BO004",
+            "nom": "Eau",
+            "description": "Eau plate rafraîchissante",
+            "categorie": "boissons",
+            "prix": 1,
+            "allergenes": []
+        },
+        {
+            "reference": "PLA001",
+                        "nom": "sandwich poulet",
+            "description": "Sandwich au poulet et aux crudités",
+            "categorie": "plats",
+            "prix": 0,
+            "allergenes": []
+        },
+        {
+            "reference": "GA001",
+            "nom": "kinder bueno white",
+            "description": "Gaufrettes aux noisettes enrobées de chocolat blanc",
+            "categorie": "gateaux",
+            "prix": 1.9,
+            "allergenes": []
+        },
+        {
+            "reference": "GA002",
+            "nom": "kinder bueno classic",
+            "description": "Gaufrettes aux noisettes enrobées de chocolat",
+            "categorie": "gateaux",
+            "prix": 1.9,
+            "allergenes": []
+        },
+        {
+            "reference": "GA003",
+            "nom": "balisto",
+            "description": "Biscuit aux céréales enrobé de chocolat",
+            "categorie": "gateaux",
+            "prix": 1.2,
+            "allergenes": []
+        },
+        {
+            "reference": "GA004",
+            "nom": "oreo",
+            "description": "Biscuits cacaotés fourrés à la crème",
+            "categorie": "gateaux",
+            "prix": 1,
+            "allergenes": []
+        },
+        {
+                        "reference": "GA005",
+            "nom": "brookie",
+            "description": "Mélange de brownie et de cookie",
+            "categorie": "gateaux",
+            "prix": 1.8,
+            "allergenes": []
+        },
+        {
+            "reference": "AP001",
+            "nom": "chips nature",
+            "description": "Chips de pommes de terre salées",
+            "categorie": "aperitifs",
+            "prix": 0.8,
+            "allergenes": []
+        },
+        {
+            "reference": "AP002",
+            "nom": "chips poulet roti",
+            "description": "Chips saveur poulet rôti",
+            "categorie": "aperitifs",
+            "prix": 0.8,
+            "allergenes": []
+        },
+        {
+            "reference": "BN001",
+            "nom": "m&m's",
+            "description": "Cacahuètes enrobées de chocolat",
+            "categorie": "bonbons",
+            "prix": 1.5,
+            "allergenes": []
+        },
+        {
+            "reference": "BN002",
+            "nom": "haribo",
+            "description": "Bonbons gélifiés",
+            "categorie": "bonbons",
+            "prix": 2,
+            "allergenes": []
+                    }
+    ],
+    "emplacements": [],
+    "stockPieces": []
+}
+
