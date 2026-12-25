@@ -8,8 +8,11 @@ public class CreationDistributeur
     public string id; //A0000A 
     public string nomOrganisation;
     public string loc;
+    
+    public Dictionary<CreationEmplacement.Emplacement, CreationEmplacement.Produit> emplacements;
+  
   }
-  public void LancerGestion()// lance la gestion des distributeur 
+  public List<Distributeur> LancerGestion()// lance la gestion des distributeur 
   {
     //Declaration 
     List<Distributeur> monDistri = new List<Distributeur>();// on crée une liste de distributeurs pour stocker les distributeurs créés par l'utilisateur
@@ -29,6 +32,8 @@ public class CreationDistributeur
       erreur();
     }
     Fin();
+
+    return monDistri;
   }
 //=========================
 //CREATION DES DISTRIBUTEUR
@@ -87,9 +92,9 @@ public class CreationDistributeur
     }
     foreach(Distributeur distrb in monDistri)
     {
-      Console.WriteLine("L'Identifient du distributeur est : " + distrb.Key.id + 
-                        "La localisation du distributeur est : " + distrb.Key.loc + 
-                        "L'organisation : " + distrb.Key.nomOrganisation);
+      Console.WriteLine("L'Identifient du distributeur est : " + distrb.id + 
+                        "La localisation du distributeur est : " + distrb.loc + 
+                        "L'organisation : " + distrb.nomOrganisation);
     }
   }
 

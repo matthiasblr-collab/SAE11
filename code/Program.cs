@@ -7,14 +7,26 @@ class Program
       //============
       //DECLARATION
       //============
-      CreationDistributeur gestion = new CreationDistributeur();// définir la class 
+      CreationDistributeur distributeur = new CreationDistributeur();// définir la class 
       CreationEmplacement emplacement = new CreationEmplacement(); //definir la class
+      distributeur.emplacements = new CreationEmplacement().creer_Emplacement();
+
     //=======
     // DEBUT
     //=======
-
-     gestion.LancerGestion();
+     distributeur.LancerGestion();
      emplacement.creer_Emplacement();
-     
+     newEmplacement = mesEmplacements;
+     newDistri= false; 
+
+     if(newDistri = true)
+    {
+      distributeur.LancerGestion();
+      newDistri=monDistri;
+      emplacement.creer_Emplacement();
+      nvDistri.emplacement;
+
+    } 
+
     }  
 }    
